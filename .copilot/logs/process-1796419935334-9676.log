@@ -1,0 +1,32 @@
+2026-12-04T21:32:15.344Z [INFO] Native runtime logging initialized
+2026-12-04T21:32:15.359Z [WARNING] [rust:standalone_host::standalone::transport] Unable to locate runtime-bundled skills beside the native runtime
+2026-12-04T21:32:17.107Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.107Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2678879ms) from https://github.com
+2026-12-04T21:32:17.107Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.238Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.238Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2679010ms) from https://github.com
+2026-12-04T21:32:17.238Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.441Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.441Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] server policy fetch skipped: no authenticated GitHub host available
+2026-12-04T21:32:17.441Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.443Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.443Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2679215ms) from https://github.com
+2026-12-04T21:32:17.443Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.486Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.486Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2679257ms) from https://github.com
+2026-12-04T21:32:17.486Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.492Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-04T21:32:17.494Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy absent)
+2026-12-04T21:32:17.494Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch starting for account https://github.com/Ahlam-Bettaieb
+2026-12-04T21:32:17.494Z [WARNING] [rust:copilot_runtime::session::api_session_options_update] Failed to reload managed hooks after enabling managed settings {"error":"no hook session for session id ******"}
+2026-12-04T21:32:17.496Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-04T21:32:17.496Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2679267ms) from https://github.com
+2026-12-04T21:32:17.496Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-04T21:32:17.496Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-04T21:32:17.497Z [INFO] [rust:rt_tgrep] tgrep status changed {"status":"server-not-running"}
+2026-12-04T21:32:17.498Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch complete for https://github.com/Ahlam-Bettaieb: bypassDisabled=false, serverFetchFailed=false, serverResolution=FreshCache, serverRetryableFailure=false, deviceLoadFailed=false
+2026-12-04T21:32:17.498Z [WARNING] [rust:events_engine::host_delivery] event was not delivered to its registered session host {"error":"GenericFailure, no session host is registered for session ******"}
+2026-12-04T21:32:18.272Z [INFO] SDK session attached: sha256:cc15ce9dad10a94e1a59b861fa38ec56b8b64dbd63ca0868247b08acc4230b8a
+2026-12-04T21:32:18.289Z [INFO] [rust:otel] OTel session policy applied
+2026-12-04T21:32:18.294Z [WARNING] [rust:standalone_host::standalone::managed_plugins::maintenance] Plugin maintenance failed {"error":"The session context changed before the plugin operation"}
+2026-12-04T21:32:18.296Z [INFO] [rust:rt_tgrep] tgrep status changed {"status":"server-not-running"}

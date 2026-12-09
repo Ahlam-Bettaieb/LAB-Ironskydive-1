@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-55b32825-70d6-4375-9838-31734d23c45b.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 5c9b115b-8015-4d19-a4b1-7084d004ef45"
+  },
+  "pid": 6988,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1796808597500,
+  "workspaceFolders": [
+    "c:\\Users\\User\\Desktop\\Ironhack-Amazon-Carrier-Choice-Octobre-2026\\Bookmark Manager"
+  ],
+  "isTrusted": true
+}
