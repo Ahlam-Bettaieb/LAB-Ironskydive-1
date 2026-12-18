@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-35fca3a9-cb10-4847-9db3-c72641b477e8.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce cd88f1a8-7cf3-49f4-9fd9-4ea86db809e5"
+  },
+  "pid": 20332,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1797629462917,
+  "workspaceFolders": [
+    "c:\\Users\\User\\OneDrive\\Desktop\\Ironhack-Amazon-Carrier-Choice-Octobre-2026"
+  ],
+  "isTrusted": true
+}
